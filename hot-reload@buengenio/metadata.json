@@ -1,0 +1,7 @@
+{
+  "uuid": "hot-reload@buengenio",
+  "name": "Hot Reload",
+  "description": "Reloads a user extension in the running shell when its files change, and installs downloaded updates at once instead of at the next login.",
+  "shell-version": ["50"],
+  "url": "https://github.com/BuenGenio/gnome-shell-hot-reload"
+}
